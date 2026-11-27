@@ -1,0 +1,1 @@
+{"lora_s1": "runs/lora_lr0.0004/epoch1", "lora_s2": "runs/lora_e1_s2/epoch1", "dora_s1": "runs/dora_lr0.0004/epoch1", "dora_s2": "runs/dora_e1_s2/epoch1"}
