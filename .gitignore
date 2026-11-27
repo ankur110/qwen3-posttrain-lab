@@ -1,0 +1,7 @@
+.env
+pyproject.toml
+.venv/
+uv.lock
+.ipynb_checkpoints/
+__pycache__/
+*.safetensors
