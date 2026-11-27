@@ -1,0 +1,17 @@
+name,model,mode,n_shot,dataset,split,n,prompt_version,gpu,max_tokens,date,acc_strict,acc_strict_lo,acc_strict_hi,acc_flex,format_rate,trunc_rate,mean_len,mean_at_8,maj_at_8,pass_at_8
+dora_s2_math500,/root/work/merged/dora_s2,sft,0,math500,test,500,v1,L4,2048,2026-11-27,0.234,0.198,0.27,0.236,0.832,0.168,482.986,,,
+dora_s2_gsm8k,/root/work/merged/dora_s2,sft,0,gsm8k,test,1319,v1,L4,1024,2026-11-27,0.5095,0.4814,0.5345,0.5095,0.9765,0.0235,118.6702,,,
+dora_s1_math500,/root/work/merged/dora_s1,sft,0,math500,test,500,v1,L4,2048,2026-11-27,0.222,0.186,0.258,0.228,0.816,0.184,512.596,,,
+dora_s1_gsm8k,/root/work/merged/dora_s1,sft,0,gsm8k,test,1319,v1,L4,1024,2026-11-27,0.533,0.5049,0.5595,0.5337,0.9803,0.0197,113.2889,0.439,0.6058,0.7998
+lora_s2_math500,/root/work/merged/lora_s2,sft,0,math500,test,500,v1,L4,2048,2026-11-27,0.23,0.196,0.268,0.234,0.824,0.176,504.862,,,
+lora_s2_gsm8k,/root/work/merged/lora_s2,sft,0,gsm8k,test,1319,v1,L4,1024,2026-11-27,0.5254,0.4973,0.552,0.5254,0.9742,0.0258,120.4261,,,
+lora_s1_math500,/root/work/merged/lora_s1,sft,0,math500,test,500,v1,L4,2048,2026-11-27,0.234,0.198,0.272,0.234,0.81,0.19,521.848,,,
+lora_s1_gsm8k,/root/work/merged/lora_s1,sft,0,gsm8k,test,1319,v1,L4,1024,2026-11-27,0.5292,0.5019,0.5542,0.5299,0.9826,0.0174,111.4329,0.427,0.5997,0.8036
+chat4b_math500,Qwen/Qwen3-4B,chat,0,math500,test,500,v1,L4,2048,2026-11-27,0.812,0.778,0.846,0.816,0.902,0.102,778.82,0.813,0.872,0.922
+chat06_math500,Qwen/Qwen3-0.6B,chat,0,math500,test,500,v1,L4,2048,2026-11-27,0.556,0.514,0.598,0.56,0.924,0.078,670.676,0.5,0.626,0.79
+base_fewshot_math500,Qwen/Qwen3-0.6B-Base,fewshot,4,math500,test,500,v1,L4,2048,2026-11-27,0.24,0.204,0.276,0.27,0.768,0.138,435.256,0.2117,0.336,0.546
+base_zeroshot_math500,Qwen/Qwen3-0.6B-Base,zeroshot,0,math500,test,500,v1,L4,2048,2026-11-27,0.116,0.09,0.144,0.244,0.348,0.264,722.074,,,
+chat4b_gsm8k,Qwen/Qwen3-4B,chat,0,gsm8k,test,1319,v1,L4,1024,2026-11-27,0.903,0.887,0.9189,0.903,0.9985,0.0015,299.8036,0.9013,0.9249,0.9545
+chat06_gsm8k,Qwen/Qwen3-0.6B,chat,0,gsm8k,test,1319,v1,L4,1024,2026-11-27,0.6308,0.6042,0.6573,0.6323,0.9924,0.0061,265.7407,0.6061,0.7172,0.8643
+base_fewshot_gsm8k,Qwen/Qwen3-0.6B-Base,fewshot,8,gsm8k,test,1319,v1,L4,1024,2026-11-27,0.5322,0.5049,0.558,0.577,0.9067,0.0106,138.7331,0.5072,0.674,0.8446
+base_zeroshot_gsm8k,Qwen/Qwen3-0.6B-Base,zeroshot,0,gsm8k,test,1319,v1,L4,1024,2026-11-27,0.0311,0.022,0.0409,0.1592,0.05,0.0735,538.1607,,,
